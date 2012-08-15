@@ -17,7 +17,8 @@ NakloidはTD-PSOLA法を用いた，単位波形指向の歌声合成システ�
 5. [[おまけとか]]
 
 ## Nakloid配布所
-* [ver.120730](https://github.com/acknak/Nakloid/wiki/Nakloid.zip)
+* [ver.120815](https://github.com/acknak/Nakloid/wiki/Nakloid_120815.zip)
+* [ver.120730](https://github.com/acknak/Nakloid/wiki/Nakloid_120730.zip)
 
 Nakloidの使用につき発生した損害に対して作者は一切責任を負わないので注意．  
 なお添付の音声は著作権フリーです．やめて！音声に乱暴する気でしょう？エロ同人みたいに！
