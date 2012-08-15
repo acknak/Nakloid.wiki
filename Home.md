@@ -21,5 +21,6 @@ NakloidはTD-PSOLA法を用いた，単位波形指向の歌声合成システ�
 * [ver.120815](https://github.com/acknak/Nakloid/wiki/Nakloid_120815.zip)
 * [ver.120730](https://github.com/acknak/Nakloid/wiki/Nakloid_120730.zip)
 
-Nakloidの使用につき発生した損害に対して作者は一切責任を負わないので注意．  
+voiceDBにはoto.ini，○.wav，○_.frqが必要です．score.midは発声させたい音符がトラック1（MIDI編集ソフトによってはトラック0）に並んでいること，lyric.txtは文字コードがShift-JISになっていることをご確認下さい．これらの設定を変更したい場合はソースコードを変更して必殺！ダブルッ！コンッ！パーイルッ！Nakloidの使用につき発生した損害に対して作者は一切責任を負わないので注意．
+
 なお添付の音声は著作権フリーです．やめて！音声に乱暴する気でしょう？エロ同人みたいに！
