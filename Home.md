@@ -17,13 +17,17 @@ NakloidはTD-PSOLA法を用いた，単位波形指向の歌声合成システ�
 5. [[おまけとか]]
 
 ## Nakloid配布所
-* [ver.121209](https://github.com/acknak/Nakloid/wiki/Nakloid_121209.zip)
+
+Windows版のみバイナリ配布しています．他のOSをお使いの方は，それぞれの環境でのビルドをお願いします．それほど癖のあるコードではないので，大抵のコンパイラなら通る，はず……．
+
+* [ver.121216](https://github.com/acknak/Nakloid/wiki/Nakloid_121216.zip)
+* [(ver.121209)](https://github.com/acknak/Nakloid/wiki/Nakloid_121209.zip)
 * [(ver.121111)](https://github.com/acknak/Nakloid/wiki/Nakloid_121111.zip)
 * [(ver.120831)](https://github.com/acknak/Nakloid/wiki/Nakloid_120831.zip)
 * [(ver.120816)](https://github.com/acknak/Nakloid/wiki/Nakloid_120816.zip)
 * [(ver.120815)](https://github.com/acknak/Nakloid/wiki/Nakloid_120815.zip)
 * [(ver.120730)](https://github.com/acknak/Nakloid/wiki/Nakloid_120730.zip)
 
-voiceDBにはoto.ini，○.wav，○_.frqが必要です．score.midは発声させたい音符がトラック1（MIDI編集ソフトによってはトラック0）に並んでいること，lyric.txtは文字コードがShift-JISになっていることをご確認下さい．これらの設定を変更したい場合はソースコードを変更して必殺！ダブルッ！コンッ！パーイルッ！Nakloidの使用につき発生した損害に対して作者は一切責任を負わないので注意．
+voiceDBにはoto.ini，○.wav，○_.frqが必要です．歌詞情報（lyric.txtとか）は文字コードがShift-JISになっていることをご確認下さい．これらの設定はNakloid.iniである程度の変更ができるようになっています．さらに細かい調整はソースコードをいじくって必殺！ダブルッ！コンッ！パーイルッ！Nakloidの使用につき発生した損害に対して作者は一切責任を負わないので注意．
 
 ちなみに添付の音声は著作権フリーです．やめて！音声に乱暴する気でしょう？エロ同人みたいに！
