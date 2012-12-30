@@ -20,7 +20,8 @@ NakloidはTD-PSOLA法を用いた，単位波形指向の歌声合成システ�
 
 Windows版のみバイナリ配布しています．他のOSをお使いの方は，それぞれの環境でのビルドをお願いします．それほど癖のあるコードではないので，大抵のコンパイラなら通る，はず……．
 
-* [ver.121224](https://github.com/acknak/Nakloid/wiki/Nakloid_121224.zip)
+* [ver.121230](https://github.com/acknak/Nakloid/wiki/Nakloid_121230.zip)
+* [(ver.121224)](https://github.com/acknak/Nakloid/wiki/Nakloid_121224.zip)
 * [(ver.121216)](https://github.com/acknak/Nakloid/wiki/Nakloid_121216.zip)
 * [(ver.121209)](https://github.com/acknak/Nakloid/wiki/Nakloid_121209.zip)
 * [(ver.121111)](https://github.com/acknak/Nakloid/wiki/Nakloid_121111.zip)
