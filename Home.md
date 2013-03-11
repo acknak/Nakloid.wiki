@@ -21,6 +21,8 @@ NakloidはTD-PSOLA法を用いた，単位波形指向の歌声合成システ�
 
 Windows版のみバイナリ配布しています．他のOSをお使いの方は，それぞれの環境でのビルドをお願いします．それほど癖のあるコードではないので，大抵のコンパイラなら通る，はず……．
 
+**注意：バージョンアップする際は歌声DBのキャッシュファイル（.bwc）を削除するようお願いします**
+
 * [CLI版 ver.130312](https://github.com/acknak/Nakloid/wiki/Nakloid_130312.zip)　動作環境：WindowsXP以降，メモリいっぱい，CPUそこそこ
 
 * [GUI版 ver.130312](https://github.com/acknak/Nakloid/wiki/Nakloid_gui_130312.zip)　動作環境：WindowsXP以降（.NET Framework4.0以降），メモリそこそこ，CPUちょぴっと
