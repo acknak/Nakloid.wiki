@@ -32,6 +32,10 @@ score_modeでsmfを指定した場合，使用する歌詞情報（テキスト�
 
 使用する音声DB（ディレクトリ名）を指定します．voiceディレクトリ内にUTAUの音声ライブラリを設置してください．WAVファイル，FRQファイル，oto.iniは必須です．
 
+### prefixmap（Nakloid::path_prefix_map）
+
+prefixmapを指定します．UTAUで使うアレです．詳細はググっていただければ．
+
 ### トラック番号（General::track）
 
 score_modeでsmfを指定した場合，入力（path_smf）で使用するトラックを指定します．
@@ -54,7 +58,19 @@ score_modeでsmfを指定した場合，入力（path_smf）で使用するト�
 
 ### 入力にピッチリストを使用（General::path_pitches）
 
-入力にピッチリスト（.pit）を使用します．.pitファイルはfloatをバイト列にシリアライズしただけのものです．
+入力にピッチリスト（.pitもしくは.lf0）を使用します．
+
+### 入力モード（General::pitch_mode）
+
+ピッチリスト（入力）の形式を指定します．モードは下記の通り．
+
+* Nakloid Pitches Fileモード（pit）
+
+.pitファイルはfloatをバイト列にシリアライズしただけのものです．「ピッチリストを出力」を指定していると吐き出されるアレ．
+
+* Sinsy Pitches Fileモード（lf0）
+
+Sinsy使用時に出力されるピッチリストです．モード名は適当．NakloidとSinsyで発声タイミングが違うので，あまりうまくいかないようです．
 
 ### ピッチリストを出力（General::path_output_pit）
 
@@ -126,3 +142,8 @@ TD-PSOLA法で用いるLanczos窓のローブ幅を指定します．3で問題�
 * 周期（PitchArranger::pitch_vibrato）
 
 ビブラートを指定します．詳細は[[Nakloidの仕組み]]の歌声特性付与の項目を参照．
+
+### 微細振動（PitchArranger::finefluctuation）
+* 標準偏差（PitchArranger::finefluctuation_deviation）
+
+微細振動を指定します．正規分布の乱数でピッチを揺らしますが，効果の程は……．
