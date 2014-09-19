@@ -1,5 +1,7 @@
 [[HOME]]
 
+**※近日中に修正予定**
+
 NakloidはNakloid.iniをいじることでパラメータを設定することができます．ちょっとややこしいので，[[HOME]]で配布しているGUI版（という名のNakloid.iniエディター）がオヌヌメです．ちなみにNakloid.iniはその名の通り[INIファイル](http://ja.wikipedia.org/wiki/INI%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)なので，セミコロンでのコメントアウト等が有効です．参考設定は[こちら](https://github.com/acknak/Nakloid/blob/master/Nakloid.ini)．
 
 ## 入力
