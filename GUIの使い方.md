@@ -25,11 +25,27 @@ Nakloidは、本体だけでは歌声を合成できません。UTAUと同様、
 
 ボーカルと楽譜を準備したら、いよいよNakloidをダウンロードしましょう。[リリースページ](https://github.com/acknak/Nakloid/releases)の「Downloads」にある「NakloidGUI.zip」からダウンロードできます。解凍すると「Nakloid.exe」と「NakloidGUI.exe」が作成されますが、当面は、前者は気にせずとも大丈夫です。
 
+![解凍直後](https://github.com/acknak/Nakloid/wiki/images/3-1-1.png)
+
 「NakloidGUI.exe」を起動すると、最初は「設定ファイルが読み込めませんでした」「歌手情報が読み込めませんでした」といったポップアップが出ると思いますが、気にせず「OK」ボタンを押して立ち上げて下さい。
+
+![ポップアップ](https://github.com/acknak/Nakloid/wiki/images/3-1-2.png)
+
+新たに下記三つのファイルが生成されますが、いずれもNakloidが裏で使用するファイルですので、無視していただいて問題ありません。
+
+* temporaryフォルダ：歌声合成に伴い必要となる一時ファイルの保管場所です。
+* lock：二重起動を防止するためのファイルです。Nakloidの終了と同時に削除されます。
+* naklooidGUI.properties：設定ファイルです。本体の「オプション」から変更することができるため、直接編集する必要はありません。
+
+![初期メイン画面](https://github.com/acknak/Nakloid/wiki/images/3-1-3.png)
 
 まずは用意したボーカルを読み込みます。「ファイル」の「ボーカルをインポート」から、ボーカルを選択して下さい。無事に展開できれば、「ピッチマークファイルを新規に生成しますか？」というポップアップが出るかと思いますが、時間がかかるため最初はとりあえず「NO」ボタンを押して下さい。「～をインポートしました」となれば成功です。
 
+![ボーカル読み込み](https://github.com/acknak/Nakloid/wiki/images/3-1-4.png)
+
 次に用意した楽譜を読み込みます。「ファイル」の「楽譜をインポート」から、楽譜を選択して下さい。成功すれば、画面に音符情報が表示されるとともに、上部に歌声の波形が表示されます。
+
+![楽譜読み込み](https://github.com/acknak/Nakloid/wiki/images/3-1-5.png)
 
 ## 基本操作編
 
