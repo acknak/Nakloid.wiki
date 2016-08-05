@@ -8,11 +8,11 @@
 
 ### JREの準備
 
-Nakloid GUIはJavaで記述されているため、JRE（Java Runtime Environment）が必要となります。まずは、1.8.0以上で64bit版のJREがインストールされているかを[確認](https://www.java.com/ja/download/help/version_manual.xml)して下さい。もし入っていなければ、新たに[インストール](https://java.com/ja/download/manual.jsp)して下さい。
+Nakloid GUIはJavaで記述されているため、JRE（Java Runtime Environment）が必要となります。まずは、1.8.0以上でJREがインストールされているかを[確認](https://www.java.com/ja/download/help/version_manual.xml)して下さい。もし入っていなければ、新たに[インストール](https://java.com/ja/download/manual.jsp)して下さい。
 
 ### ボーカルと楽譜の準備
 
-Nakloidは、本体だけでは歌声を合成できません。UTAUと同様、ボーカル（音源、歌声情報）が必要です。下記あたりがオススメですが、他のボーカルも使用可能です。
+Nakloidは、本体だけでは歌声を合成できません。UTAUと同様、ボーカル（音源、歌声情報）が必要です。下記がオススメですが、他のボーカルも使用可能です。
 
 * [重音テト](http://kasaneteto.jp/index.html)
 * [波音リツ](http://www.canon-voice.com)
@@ -25,7 +25,7 @@ Nakloidは、本体だけでは歌声を合成できません。UTAUと同様、
 
 ### Nakloidのダウンロードと初期設定
 
-ボーカルと楽譜を準備したら、いよいよNakloidをダウンロードしましょう。[リリースページ](https://github.com/acknak/Nakloid/releases)の「Downloads」にある「NakloidGUI.zip」からダウンロードできます。解凍すると「Nakloid.exe」と「NakloidGUI.exe」が作成されますが、当面は、前者は気にせずとも大丈夫です。
+ボーカルと楽譜を準備したら、いよいよNakloidをダウンロードしましょう。[リリースページ](https://github.com/acknak/Nakloid/releases)の「Downloads」にある「NakloidGUI.zip」からダウンロードできます。
 
 ![解凍直後](https://github.com/acknak/Nakloid/wiki/images/3-1-1.png)
 
@@ -33,15 +33,14 @@ Nakloidは、本体だけでは歌声を合成できません。UTAUと同様、
 
 ![ポップアップ](https://github.com/acknak/Nakloid/wiki/images/3-1-2.png)
 
-新たに下記三つのファイルが生成されますが、いずれもNakloidが裏で使用するファイルですので、無視していただいて問題ありません。
+下記のファイルが新たに生成されますが、いずれもNakloidが裏で使用するファイルですので、無視していただいて問題ありません。
 
 * temporaryフォルダ：歌声合成に伴い必要となる一時ファイルの保管場所です。
 * lock：二重起動を防止するためのファイルです。Nakloidの終了と同時に削除されます。
-* nakloidGUI.properties：設定ファイルです。本体の「オプション」から変更することができるため、直接編集する必要はありません。
 
 ![初期メイン画面](https://github.com/acknak/Nakloid/wiki/images/3-1-3.png)
 
-まずは用意したボーカルを読み込みます。「ファイル」の「ボーカルをインポート」から、ボーカルを選択して下さい。無事に展開できれば、「ピッチマークファイルを新規に生成しますか？」というポップアップが出るかと思いますが、時間がかかるため最初はとりあえず「NO」ボタンを押して下さい。「～をインポートしました」となれば成功です。
+まずは用意したボーカルを読み込みます。「ファイル」の「ボーカルをインポート」から、ボーカルを選択して下さい。無事に展開できれば、「ピッチマークファイルを新規に生成しますか？」というポップアップが出るかと思いますが、最初はとりあえず「NO」ボタンを押して下さい。「～をインポートしました」となれば成功です。
 
 ![ボーカル読み込み](https://github.com/acknak/Nakloid/wiki/images/3-1-4.png)
 
@@ -100,4 +99,4 @@ Nakloidは、本体だけでは歌声を合成できません。UTAUと同様、
 ### その他
 
 * 「オプション」の「設定」からNakloidの細かな調整ができますが、基本的に修正の必要はありません。各パラメータは、ソースコードを確認の上で、慎重に修正して下さい。なお、「Restore Defaults」から初期値に戻すことができます。
-* メイン画面左上のアイコンは、ダブルクリックでボーカルのreadme.txtを開けます。なお、通常は、UTAU以外のソフトでの動作を想定されていない音源ばかりだと思いますので、間違ってもNakloidの使い方を各ボーカルの配布先で行わないように。
+* メイン画面左上のアイコンは、ダブルクリックでボーカルのreadme.txtを開けます。なお、通常は、UTAU以外のソフトでの動作を想定されていない音源ばかりだと思いますので、間違ってもNakloidの使い方を各ボーカルの配布先で聞かないようお願いします。
